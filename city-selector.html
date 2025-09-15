@@ -1,0 +1,17 @@
+<div class="custom-modal">
+  <h2 class="modal-header">Şehir Seç</h2>
+
+  <input
+    type="text"
+    class="modal-search"
+    placeholder="Şehir Ara..."
+    [(ngModel)]="searchText"
+  />
+
+  <div class="modal-list">
+    <div *ngFor="let city of filteredCities" class="modal-list-item">
+      <span>{{ city }}</span>
+      <button class="select-button" (click)="selectCity(city)">Seç</button>
+    </div>
+  </div>
+</div>

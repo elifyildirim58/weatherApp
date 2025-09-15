@@ -1,0 +1,117 @@
+.city-select-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fcfeff;
+  border-radius: 20px;
+  padding: 30px;
+  width: 350px;
+  margin: 100px auto;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.app-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.select-city-btn {
+  padding: 12px 30px;
+  font-size: 18px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.weather-card-modern {
+  background: white;
+  border-radius: 10px;
+  width: 350px;
+  height: 350px;
+  padding: 20px;
+  margin: 110px auto;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.weather-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.weather-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.icon-btn, .svg-btn {
+  background: none;
+  border: none;
+  padding: 6px;                /* Buton içine boşluk ekler */
+  font-size: 20px;
+  cursor: pointer;
+  color: #1e88e5;              /* Mavi renk (istenen tema rengi) */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.weather-main img {
+  width: 120px;
+  height: 120px;
+}
+.temperature {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.description {
+  font-size: 16px;
+  margin-bottom: 10px;
+
+}
+
+.location {
+  font-size: 14px;
+  color: #555;
+  margin-top: 10px;
+  margin-right: 12px;
+}
+
+.weather-extra {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  margin-right: 20px;
+ 
+}
+.city-underline {
+  width: 100%;
+  height: 2px;
+  background-color: #d3d2d2;
+  margin: 6px auto 14px auto;
+  margin-top: 15px;
+ 
+}
+.city-title-underline{
+  width: 100%;
+  height: 2px;
+  background-color: #d3d2d2;
+  margin: 6px auto 14px auto;
+  margin-bottom: 5px;
+}
+.weather-icons {
+  width: 80px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
